@@ -46,7 +46,7 @@ async function run() {
                     corsRuleName: "allowLocalAndAll",
                     allowedOrigins: [
                         "http://localhost:3000",
-                        "http://192.168.1.7:3000",
+                        "https://file-transfer-blue.vercel.app",
                     ],
                     allowedOperations: [
                         "s3_put",
