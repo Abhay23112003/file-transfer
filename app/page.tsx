@@ -86,7 +86,6 @@ export default function UploadPage() {
 
         xhr.onerror = () => reject(new Error("Upload failed"));
         xhr.onabort = () => reject(new Error("Upload cancelled"));
-        xhr.setRequestHeader("x-amz-meta-original-name", file.name);
         xhr.send(file);
       });
 
